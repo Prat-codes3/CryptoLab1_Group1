@@ -14,12 +14,10 @@ The main goal of CryptoLabX is to develop a reusable cryptanalysis framework tha
 
 | Name     | Role                    |
 | -------- | ----------------------- |
-| Member 1 | Project Developer       |
-| Member 2 | Documentation & Testing |
-| Member 3 | Module Development      |
-| Member 4 | Research & Analysis     |
+| Member 1 | Pratik Wankhede       |
+| Member 2 | Archit 
 
-*(Replace the names and roles with your actual group details.)*
+
 
 ---
 
